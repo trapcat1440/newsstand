@@ -40,7 +40,7 @@ export function Hero() {
             >
               Our Partners
               <img
-                src="https://www.lduhtrp.net/image-101756007-10443867"
+                src="https://www.awltovhc.com/image-101756007-10443863"
                 width="120"
                 height="60"
                 alt="Our partners"
