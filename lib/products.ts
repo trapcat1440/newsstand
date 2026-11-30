@@ -55,15 +55,16 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.62 0.24 25)",
   },
   {
-    id: "Smithsonian",
-    name: "SMITHSONIAN",
-    tagline: "This magazine chronicles the arts, environment, sciences and popular culture of the times. It is edited for modern, well-rounded individuals with diverse, general interest..",
+    id: "Boating",
+    name: "Boating",
+    tagline: "For the informed powerboat and power-oriented yachting enthusiast, saltwater or freshwater. If you own a boat or are thinking of buying one. Boating is a must publication for all boat owners..",
     description:
-      "We're the food magazine that chefs and food enthusiasts turn to for inspiration. In each issue we go on-location and encapsulate a chef's journey with stunning full-page, large-format photos that pay homage to one-of-a-kind recipes. Each issue comes hardbound with gorgeous glossy pages, a point of reference and keepsake.",
+      "For the informed powerboat and power-oriented yachting enthusiast, saltwater or freshwater. If you own a boat or are thinking of buying one. Boating is a must publication for all boat owners.",
     category: "Daily Life",
     issue: "Issue NEW",
-    priceInCents: 6199,
-    image: "/covers/Smithsonian-195.jpeg",
+    originalPriceInCents: 5899,
+    priceInCents: 3999,
+    image: "/covers/Boating-228.jpeg",
     accent: "oklch(0.75 0.16 85)",
   },
   {
