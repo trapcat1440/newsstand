@@ -94,15 +94,16 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.55 0.15 155)",
   },
   {
-    id: "Adult",
-    name: "Fox (18+)",
-    tagline: "Fox magazine is a premier adult publication for men",
+    id: "Media",
+    name: "Forbes",
+    tagline: "Edited for management in U.S. corporations and those aspiring to senior executive positions. Provides readers with a broad range of information useful in their business and personal lives.",
     description:
-      " Every issue features provocative pictures and articles for your entertainment. Featuring your favorite porn stars in various photos, you will love all the images and articles that each issue provides you with.",
-    category: "Adult Media",
+      "Edited for management in U.S. corporations and those aspiring to senior executive positions. Provides readers with a broad range of information useful in their business and personal lives..",
+    category: " Media",
     issue: "Issue NEW",
-    priceInCents: 7000,
-    image: "/covers/Fox-3187.jpeg",
+    originalPriceInCents: 4599,
+    priceInCents: 3999,
+    image: "/covers/Forbes-55.jpeg",
     accent: "oklch(0.6 0.22 350)",
   },
   {
