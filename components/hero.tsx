@@ -34,13 +34,13 @@ export function Hero() {
 
           <div className="mt-6">
             <a
-              href="https://www.jdoqocy.com/click-101756007-11921710"
+              href="https://www.kqzyfj.com/click-101756007-15742875"
               target="_top"
               className="inline-flex items-center gap-3 text-sm font-bold uppercase tracking-wider transition-opacity hover:opacity-70"
             >
               Our Partners
               <img
-                src="https://www.tqlkg.com/image-101756007-11921710"
+                src="https://www.lduhtrp.net/image-101756007-10443867"
                 width="120"
                 height="60"
                 alt="Our partners"
