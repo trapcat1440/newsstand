@@ -23,8 +23,11 @@ export const metadata: Metadata = {
   description:
     "A bold newsstand for the endlessly curious. Buy single issues of the best independent magazines across tech, news, food, design, travel, art, business, and music.",
   generator: "v0.app",
+  icons: {
+    icon: "/covers/favicon.png",
+    apple: "/covers/favicon.png",
+  },
 }
-
 export const viewport: Viewport = {
   colorScheme: "light",
   themeColor: "#f8f6ef",
