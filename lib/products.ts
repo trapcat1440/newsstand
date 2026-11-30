@@ -69,7 +69,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "Adult",
-    name: "Adult Magazine",
+    name: "Barely Legal ",
     tagline: "Barely Legal can be described in three words: girls, girls, girls. Need three more words?",
     description:
       "Barely Legal can be described in three words: girls, girls, girls. Need three more words?.",
@@ -81,15 +81,16 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.5 0.02 240)",
   },
   {
-    id: "Mad Magazine",
-    name: "MAD Magazine",
-    tagline: "MAD Magazine has been America’s longest-running humor magazine with a never-ending quest to poke fun at everything pop culture — from movies and music to parents and politics!",
+    id: "Gardening",
+    name: "Fine Gardening",
+    tagline: "Covers fundamentals & practical design ideas, as well as how to care for specific plants, build garden structures, handle trouble spots in the garden & keep a healthy lawn. Written by first hand gardeners.",
     description:
-      "MAD Magazine has been America’s longest-running humor magazine with a never-ending quest to poke fun at everything pop culture — from movies and music to parents and politics!",
-    category: "Weather",
+      "Covers fundamentals & practical design ideas, as well as how to care for specific plants, build garden structures, handle trouble spots in the garden & keep a healthy lawn. Written by first hand gardeners.",
+    category: "Garden",
     issue: "Issue NEW",
-    priceInCents: 7295,
-    image: "/covers/MAD Magazine-5583.jpeg",
+    originalPriceInCents: 4099,
+    priceInCents: 2895,
+    image: "/covers/Fine Gardening-1114.jpeg",
     accent: "oklch(0.55 0.15 155)",
   },
   {
