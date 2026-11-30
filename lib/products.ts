@@ -42,15 +42,16 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.55 0.2 260)",
   },
   {
-    id: "TIME",
-    name: "TIME",
-    tagline: "TIME is an award-winning American news magazine that reports on politics, health, business, technology, science, entertainment, and world news. Founded in 1923, TIME is a leader in the publishing industry and has been a trusted news publication since its inception. As an authoritative periodical, TIME covers a wide range of U.S. and world news topics",
+    id: "BOMB Magazine",
+    name: "BOMB Magazine",
+    tagline: "Conversations between artists, writers, directors, and musicians since 1981. Covers new art, writing, theater and film. Publishes interviews with people in the arts and publishes contemporary fiction and original artwork.",
     description:
-      "TIME is an award-winning American news magazine that reports on politics, health, business, technology, science, entertainment, and world news. Founded in 1923, TIME is a leader in the publishing industry and has been a trusted news publication since its inception. As an authoritative periodical, TIME covers a wide range of U.S. and world news topics",
-    category: "Wellness",
+      "Conversations between artists, writers, directors, and musicians since 1981. Covers new art, writing, theater and film. Publishes interviews with people in the arts and publishes contemporary fiction and original artwork.",
+    category: "Entertainment",
     issue: "Issue NEW",
-    priceInCents: 9099,
-    image: "/covers/Time-1006.jpeg",
+    originalPriceInCents: 7999,
+    priceInCents: 6599,
+    image: "/covers/Bomb Magazine-40048.jpeg",
     accent: "oklch(0.62 0.24 25)",
   },
   {
