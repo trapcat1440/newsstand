@@ -25,7 +25,7 @@ export const PRODUCTS: Product[] = [
     issue: "Issue NEW",
     originalPriceInCents: 3599,
     priceInCents: 2199,
-    image: "/covers/The Excellent Place.jpeg",
+    image: "/covers/The Excellent Place(Edited) (Magazines (Large)).jpeg",
     accent: "oklch(0.55 0.2 260)",
 },
   {
