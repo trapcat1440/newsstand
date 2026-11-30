@@ -22,10 +22,11 @@ export const PRODUCTS: Product[] = [
       "Avenue52 NY releasing the excellent place magazine strikes into architecture endavour with classy chairs and sofas..",
     category: "Home & Room",
     issue: "Issue NEW",
-    priceInCents: 3599,
+    originalPriceInCents: 3599,
+    priceInCents: 2199,
     image: "/covers/The Excellent Place ( Full print ) (3).pdf (17).jpeg",
     accent: "oklch(0.55 0.2 260)",
-  },
+},
   {
     id: "National WildLife",
     name: "National Wildlife",
