@@ -36,9 +36,20 @@ export function MagazineCard({
           <h3 className="font-display text-4xl uppercase leading-none tracking-tight">
             {product.name}
           </h3>
-          <span className="shrink-0 font-display text-2xl leading-none text-primary">
-            {formatPrice(product.priceInCents)}
-          </span>
+         <div className="flex shrink-0 items-baseline gap-2 font-display">
+  {product.originalPriceInCents && (
+    <>
+      <span className="text-sm text-gray-400 line-through">
+        {formatPrice(product.originalPriceInCents)}
+      </span>
+      <span className="text-sm text-gray-400">/</span>
+    </>
+  )}
+
+  <span className="text-2xl leading-none text-red-600">
+    {formatPrice(product.priceInCents)}
+  </span>
+</div>
         </div>
 
         <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
