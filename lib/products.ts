@@ -68,15 +68,16 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.75 0.16 85)",
   },
   {
-    id: "Arts",
-    name: "Dancing Magazine",
-    tagline: "For over 80 years, dancers have turned to Dance Magazine for the most relevant, cutting edge and influential dance coverage",
+    id: "Adult",
+    name: "Adult Magazine",
+    tagline: "Barely Legal can be described in three words: girls, girls, girls. Need three more words?",
     description:
-      "Architecture and design that shapes the everyday, For over 80 years, dancers have turned to Dance Magazine for the most relevant, cutting edge and influential dance coverage.",
-    category: "Arts & Dance",
+      "Barely Legal can be described in three words: girls, girls, girls. Need three more words?.",
+    category: "Adult",
     issue: "Issue NEW",
-    priceInCents: 4077,
-    image: "/covers/Dance Magazine-356.jpeg",
+    originalPriceInCents: 19899,
+    priceInCents: 16099,
+    image: "/covers/Barely Legal (no DVD)-40058.jpeg",
     accent: "oklch(0.5 0.02 240)",
   },
   {
