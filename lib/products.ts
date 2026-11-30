@@ -6,6 +6,7 @@ export interface Product {
   category: string
   issue: string
   priceInCents: number
+  originalPriceInCents?: number
   image: string
   accent: string
 }
