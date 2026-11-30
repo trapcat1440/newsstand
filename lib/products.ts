@@ -29,15 +29,16 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.55 0.2 260)",
 },
   {
-    id: "National WildLife",
-    name: "National Wildlife",
-    tagline: "National wildlife is the magazine for wild life and nature scenes. More and more the nature scenes show wildlife.",
+    id: "Archaeology",
+    name: "Archaeology",
+    tagline: "Archaeology magazine brings the ancient world to life. Archaeology offers readers incisive reporting, vivid storytelling, compelling photography -- and the latest news from around the globe -- all devoted to exploring the world's ancient pas.",
     description:
-      "National wildlife is the magazine for wild life and nature scenes. More and more the nature scenes show wildlife.",
+      "Archaeology magazine brings the ancient world to life. Archaeology offers readers incisive reporting, vivid storytelling, compelling photography -- and the latest news from around the globe -- all devoted to exploring the world's ancient pas.",
     category: "Nature & Animal",
     issue: "Issue NEW",
-    priceInCents: 5799,
-    image: "/covers/National Wildlife-5861.jpeg",
+    originalPriceInCents: 3599,
+    priceInCents: 2199,
+    image: "/covers/Archaeology-514.jpeg",
     accent: "oklch(0.55 0.2 260)",
   },
   {
