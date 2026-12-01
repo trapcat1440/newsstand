@@ -120,15 +120,16 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.5 0.13 160)",
   },
   {
-    id: "Travel",
-    name: "Hawaii",
-    tagline: "Dreaming of palm trees and white sand beaches? Flower lei and aloha?",
+    id: "Government",
+    name: "Newsmax",
+    tagline: "Newsmax Magazine is the one source that brings you in-depth cover stories, unvarnished truth you deserve, and hard hitting investigative reports that you can't find in mainstream media outlets.",
     description:
-      "Every issue of HAWAII Magazine is like a vacation in the Islands, showcasing the beauty of Hawaii, its people, its culture, its food and all of the places, activities and events you'll want to experience on your next visit.",
-    category: "Travel",
+      "Newsmax Magazine is the one source that brings you in-depth cover stories, unvarnished truth you deserve, and hard hitting investigative reports that you can't find in mainstream media outlets.",
+    category: "Government",
     issue: "Issue NEW",
-    priceInCents: 1599,
-    image: "/covers/Hawaii-40201.jpeg",
+    originalPriceInCents: 8999,
+    priceInCents: 7599,
+    image: "/covers/Newsmax-54222.jpeg",
     accent: "oklch(0.55 0.24 310)",
   },
 ]
