@@ -4,14 +4,14 @@ import Image from "next/image"
 const REVIEWS = [
   {
     id: 1,
-    title: "The Future of Independent Print",
-    magazine: "Magazine Name",
-    category: "Culture & Design",
+    title: "The Excellent Place by Avenue52 NY",
+    magazine: "Excellent Place",
+    category: "Home & Furniture",
     date: "December 2026",
     rating: 5,
     cover: "/reviews/The Excellent Place(Edited) (Magazines (Large)).jpeg",
     excerpt:
-      "A beautifully produced publication that celebrates independent thinking, striking photography and thoughtful editorial.",
+      "The excellent place dives into 25 furniture designers..",
     review:
       "This issue demonstrates everything that makes independent publishing special. The photography is excellent, the writing is engaging and the overall design makes it a pleasure to read.",
     verdict: "A brilliant addition to any magazine collection.",
