@@ -62,6 +62,12 @@ export function Hero() {
             >
               How it works
             </a>
+            <a
+              href="reviews.html"
+              className="border-2 border-foreground px-6 py-4 text-sm font-bold uppercase tracking-widest shadow-[0_5px_0_rgba(0,0,0,0.15)] transition-all hover:-translate-y-1 hover:bg-primary hover:text-primary-foreground active:translate-y-1 active:shadow-none"
+            >
+              How it works
+            </a>
           </div>
         </div>
 
