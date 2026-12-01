@@ -9,7 +9,7 @@ const REVIEWS = [
     category: "Culture & Design",
     date: "December 2026",
     rating: 5,
-    cover: "/reviews/magazine-1.jpg",
+    cover: "/reviews/The Excellent Place(Edited) (Magazines (Large)).jpeg",
     excerpt:
       "A beautifully produced publication that celebrates independent thinking, striking photography and thoughtful editorial.",
     review:
