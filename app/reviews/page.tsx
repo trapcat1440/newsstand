@@ -19,16 +19,16 @@ const REVIEWS = [
   },
   {
     id: 2,
-    title: "A Fresh Perspective",
-    magazine: "Another Magazine",
-    category: "Art & Photography",
+    title: "The Excellent Place by Avenue52 NY",
+    magazine: "Excellent Place Magazine ",
+    category: "Home & Furniture",
     date: "December 2026",
     rating: 4,
-    cover: "/reviews/magazine-2.jpg",
+    cover: "/reviews/excellentplacereview.jpeg",
     excerpt:
-      "An interesting mix of visual storytelling, creative ideas and independent voices.",
+      "An well made furniture magazine with more than 20 pages.",
     review:
-      "A strong issue with plenty to explore. Its visual approach is particularly impressive, making this a publication worth discovering.",
+      "A well made furniture magazine that introduces me to high end furniture designers I thought I did not need for my home.",.",
     verdict: "Well worth picking up.",
     productLink: "/",
   },
@@ -52,12 +52,12 @@ export default function ReviewsPage() {
 
           <div className="mt-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Honest opinions. Great publications. Discover the magazines
+               Discover the magazines
               worth picking up, reading and collecting.
             </p>
 
             <p className="text-sm font-bold uppercase tracking-widest">
-              The Newsstand Review Desk
+              Agency Reading Reviews
             </p>
           </div>
         </div>
@@ -193,7 +193,7 @@ export default function ReviewsPage() {
         {/* FOOTER STRIP */}
         <div className="border-y-2 border-foreground bg-primary px-6 py-8 text-center text-primary-foreground">
           <p className="font-display text-3xl font-black uppercase md:text-5xl">
-            Independent. Original. Worth Reading.
+            Magazines. Original. Worth Reading.
           </p>
         </div>
 
