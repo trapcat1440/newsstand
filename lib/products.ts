@@ -123,8 +123,7 @@ export const PRODUCTS: Product[] = [
     id: "Government",
     name: "Newsmax",
     tagline: "Newsmax Magazine is the one source that brings you in-depth cover stories, unvarnished truth you deserve, and hard hitting investigative reports that you can't find in mainstream media outlets.",
-    description:
-      "Newsmax Magazine is the one source that brings you in-depth cover stories, unvarnished truth you deserve, and hard hitting investigative reports that you can't find in mainstream media outlets.",
+    description: "Newsmax Magazine is the one source that brings you in-depth cover stories, unvarnished truth you deserve, and hard hitting investigative reports that you can't find in mainstream media outlets.",
     category: "Government",
     issue: "Issue NEW",
     originalPriceInCents: 8999,
