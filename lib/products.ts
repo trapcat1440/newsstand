@@ -109,11 +109,9 @@ export const PRODUCTS: Product[] = [
   {
     id: "Family & Kids",
     name: "Highlights",
-    tagline: "Every issue of Highlights offers ‘Fun with a Purpose’—rich, thoughtful content that helps them grow to become curious, creative, caring, and confident. Kids will love the stories, articles, games, puzzles, riddles, recipes, crafts, and activities. Ages 6-12
-",
+    tagline: "Every issue of Highlights offers ‘Fun with a Purpose’—rich, thoughtful content that helps them grow to become curious, creative, caring, and confident. Kids will love the stories, articles, games, puzzles, riddles, recipes, crafts, and activities. Ages 6-12",
     description:
-      "Every issue of Highlights offers ‘Fun with a Purpose’—rich, thoughtful content that helps them grow to become curious, creative, caring, and confident. Kids will love the stories, articles, games, puzzles, riddles, recipes, crafts, and activities. Ages 6-12
-.",
+      "Every issue of Highlights offers ‘Fun with a Purpose’—rich, thoughtful content that helps them grow to become curious, creative, caring, and confident. Kids will love the stories, articles, games, puzzles, riddles, recipes, crafts, and activities. Ages 6-12.",
     category: "Kids & Family",
     issue: "Issue NEW",
     originalPriceInCents: 8599,
