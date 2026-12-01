@@ -28,7 +28,7 @@ const REVIEWS = [
     excerpt:
       "An well made furniture magazine with more than 20 pages.",
     review:
-      "A well made furniture magazine that introduces me to high end furniture designers I thought I did not need for my home.",.",
+      "A well made furniture magazine that introduces me to high end furniture designers I thought I did not need for my home.",
     verdict: "Well worth picking up.",
     productLink: "/",
   },
