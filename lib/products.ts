@@ -107,15 +107,18 @@ export const PRODUCTS: Product[] = [
     accent: "oklch(0.6 0.22 350)",
   },
   {
-    id: "Sports",
-    name: "Motor Trend",
-    tagline: "This is a contemporary world car magazine which provides evaluations of automotive products for all varieties and styles of cars.",
+    id: "Family & Kids",
+    name: "Highlights",
+    tagline: "Every issue of Highlights offers ‘Fun with a Purpose’—rich, thoughtful content that helps them grow to become curious, creative, caring, and confident. Kids will love the stories, articles, games, puzzles, riddles, recipes, crafts, and activities. Ages 6-12
+",
     description:
-      "This is a contemporary world car magazine which provides evaluations of automotive products for all varieties and styles of cars.",
-    category: "Sports",
+      "Every issue of Highlights offers ‘Fun with a Purpose’—rich, thoughtful content that helps them grow to become curious, creative, caring, and confident. Kids will love the stories, articles, games, puzzles, riddles, recipes, crafts, and activities. Ages 6-12
+.",
+    category: "Kids & Family",
     issue: "Issue NEW",
-    priceInCents: 4500,
-    image: "/covers/Motor Trend-88.jpeg",
+    originalPriceInCents: 8599,
+    priceInCents: 5299,
+    image: "/covers/Highlights-40245.jpeg",
     accent: "oklch(0.5 0.13 160)",
   },
   {
